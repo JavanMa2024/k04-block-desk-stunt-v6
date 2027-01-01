@@ -1,0 +1,40 @@
+/* 自动由 tools/ui_cutout.py 像素标定与离线商业字体配置生成（请勿手改） */
+/* 本局免费可商用(SIL OFL)离线展示字体：站酷快乐体（ZCOOL KuaiLe · SIL OFL 免费商用） */
+@font-face {
+  font-family: "GameDisplayFont";
+  src: url("../fonts/zcool_kuaile.ttf") format("truetype");
+  font-weight: 400 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  --ui-display-font: "GameDisplayFont", "PingFang SC", "HarmonyOS Sans SC", "Microsoft YaHei", sans-serif;
+  --ui-body-font: "PingFang SC", "HarmonyOS Sans SC", "Microsoft YaHei", "Segoe UI", system-ui, sans-serif;
+  --ui-stroke-color: #1E2A4A;
+  --ui-logo-ratio: 446 / 260;
+  --ui-btn-start-ratio: 466 / 260;
+  --ui-btn-start-text-top: 40.0%;
+  --ui-btn-primary-ratio: 466 / 260;
+  --ui-btn-primary-text-top: 40.0%;
+  --ui-btn-secondary-ratio: 421 / 220;
+  --ui-btn-secondary-text-top: 48.0%;
+  --ui-btn-pill-ratio: 457 / 190;
+  --ui-btn-pill-text-top: 40.0%;
+  --ui-btn-icon-ratio: 217 / 220;
+  --ui-bar-frame-ratio: 2.28 / 1;
+  --ui-bar-inner-inset: 28% 22% 28% 22%;
+  --ui-gauge-bezel-ratio: 391 / 395;
+  --ui-gauge-inner-inset: 14.9% 13.6% 12.4% 13.6%;
+  --ui-gauge-ring-ratio: 391 / 395;
+  --ui-gauge-ring-inset: 14.9% 13.6% 12.4% 13.6%;
+  --ui-gauge-frame-ratio: 391 / 395;
+  --ui-gauge-frame-inset: 14.9% 13.6% 12.4% 13.6%;
+  --ui-panel-frame-ratio: 1.28 / 1;
+  --ui-panel-safe-padding: 15.5% 15.0%;
+  --ui-slot-frame-ratio: 260 / 252;
+  --ui-slot-inner-inset: 20.6% 20.0% 21.8% 19.6%;
+  --ui-header-crest-ratio: 408 / 220;
+  --ui-rank-badge-ratio: 220 / 195;
+  --ui-nitro-icon-ratio: 192 / 220;
+}

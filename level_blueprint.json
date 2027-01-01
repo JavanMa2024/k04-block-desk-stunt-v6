@@ -1,0 +1,260 @@
+{
+  "track_id": "track_1",
+  "name": "积木堡直尺铅笔塔",
+  "archetype_id": "double_overpass_coaster",
+  "archetype_name": "过山车双立交",
+  "modifiers": {
+    "mirror_x": false,
+    "reverse": true,
+    "rotate_deg": 45.0,
+    "elevation_scale": 1.08,
+    "aspect_x": 1.0,
+    "aspect_z": 1.0
+  },
+  "track_control_points": [
+    [
+      -96.2,
+      0.0,
+      56.6,
+      7.3,
+      "start_straight"
+    ],
+    [
+      -127.3,
+      0.54,
+      25.5,
+      7.07,
+      "final_join"
+    ],
+    [
+      -141.4,
+      3.78,
+      -11.3,
+      6.84,
+      "sw_hairpin"
+    ],
+    [
+      -96.2,
+      8.1,
+      0.0,
+      6.61,
+      "sw_dive"
+    ],
+    [
+      -33.9,
+      12.42,
+      -11.3,
+      6.03,
+      "overpass_2_top"
+    ],
+    [
+      14.1,
+      15.12,
+      -50.9,
+      6.03,
+      "overpass_2_entry"
+    ],
+    [
+      32.5,
+      18.9,
+      -103.2,
+      6.03,
+      "nw_crest"
+    ],
+    [
+      -11.3,
+      15.66,
+      -135.8,
+      6.03,
+      "nw_peak"
+    ],
+    [
+      -63.6,
+      8.1,
+      -114.6,
+      6.03,
+      "west_climb"
+    ],
+    [
+      -65.1,
+      2.7,
+      -59.4,
+      5.57,
+      "west_bend_s"
+    ],
+    [
+      -38.2,
+      0.0,
+      -7.1,
+      5.76,
+      "underpass_2_low"
+    ],
+    [
+      11.3,
+      0.0,
+      22.6,
+      5.76,
+      "valley_straight"
+    ],
+    [
+      66.5,
+      2.16,
+      32.5,
+      6.0,
+      "underpass_1_low"
+    ],
+    [
+      110.3,
+      8.64,
+      48.1,
+      5.8,
+      "underpass_1_entry"
+    ],
+    [
+      137.2,
+      16.2,
+      15.6,
+      5.8,
+      "ne_loop_e"
+    ],
+    [
+      108.9,
+      17.82,
+      -29.7,
+      5.8,
+      "ne_peak"
+    ],
+    [
+      49.5,
+      12.96,
+      -26.9,
+      5.8,
+      "north_climb"
+    ],
+    [
+      58.0,
+      15.12,
+      32.5,
+      6.38,
+      "overpass_1_top"
+    ],
+    [
+      84.9,
+      10.8,
+      79.2,
+      6.38,
+      "overpass_1_entry"
+    ],
+    [
+      56.6,
+      4.86,
+      124.5,
+      6.6,
+      "east_rise"
+    ],
+    [
+      -1.4,
+      1.08,
+      131.5,
+      6.82,
+      "se_sweeper"
+    ],
+    [
+      -53.7,
+      0.0,
+      99.0,
+      7.04,
+      "start_straight"
+    ]
+  ],
+  "shortcuts": [],
+  "split_forks": [],
+  "start_and_garage": {
+    "start_arch_cp": 0,
+    "start_arch_desc": "双柱主题弧顶起跑拱门，位于开阔起跑直道中央",
+    "garage_spot": "紧邻起跑直道观景台，车头右前 35° 平视，背后清晰露出起跑拱门、高架山地与蓝天"
+  },
+  "landmarks": [
+    {
+      "id": "landmark_1",
+      "name": "积木堡",
+      "x": 93.3,
+      "z": -93.3,
+      "height_m": 28.3,
+      "blockout_parts": "由红、黄、蓝、绿积木模块堆成的多层玩具城堡，包含凸点塔楼、彩色城垛、开放式拱门和顶部旋转积木旗帜；城堡底部与发车广场相连，是起终点的主要视觉锚点。"
+    },
+    {
+      "id": "landmark_2",
+      "name": "直尺跨桥",
+      "x": -132.9,
+      "z": -82.0,
+      "height_m": 24.3,
+      "blockout_parts": "横跨书桌的巨型黄色直尺桥，桥面保留清晰刻度与数字，蓝色积木桥墩支撑两端；桥身从发车直道上方跨越，形成第一处立体立交。"
+    },
+    {
+      "id": "landmark_3",
+      "name": "铅笔塔",
+      "x": 190.9,
+      "z": 24.0,
+      "height_m": 22.3,
+      "blockout_parts": "由多支彩色铅笔围绕卷笔刀核心拼成的螺旋高塔，铅笔木纹、六角笔杆和削尖笔尖形成强烈竖向轮廓；塔顶有旋转卷笔刀齿轮，赛道沿塔身盘旋上升再回落。"
+    }
+  ],
+  "environment_zones": {
+    "water_areas": [
+      {
+        "x": -52.3,
+        "z": 41.0,
+        "radius_x": 34.0,
+        "radius_z": 24.0,
+        "y": -2.0
+      }
+    ],
+    "village_clusters": [
+      {
+        "x": 9.9,
+        "z": 91.9,
+        "count": 5
+      },
+      {
+        "x": -135.8,
+        "z": -53.7,
+        "count": 4
+      }
+    ]
+  },
+  "palette_from_master": {
+    "sky_top": "#60a5fa",
+    "sky_horizon": "#d6f2ff",
+    "road_main": "#4b5563",
+    "road_bridge": "#ef4444",
+    "road_stone": "#8b8d94",
+    "curb_a": "#ef4444",
+    "curb_b": "#facc15",
+    "terrain_low": "#e2d5b5",
+    "terrain_high": "#93c5fd",
+    "water": "#38bdf8",
+    "accent": "#22c55e"
+  },
+  "_geometry_audit": {
+    "passed": true,
+    "issues": [],
+    "metrics": {
+      "cp_count": 22,
+      "total_length_m": 1226.3,
+      "elevation_span_m": 19.2,
+      "max_slope_deg": 11.0,
+      "min_cp_angle_deg": 55.0,
+      "overpass_crossings": 2,
+      "min_crossing_clearance_m": 12.0,
+      "landmark_clearances_m": {
+        "landmark_1": 53.3,
+        "landmark_2": 58.1,
+        "landmark_3": 48.5
+      },
+      "shortcut_count": 0,
+      "shortcut_collisions": 0
+    }
+  },
+  "_cartridge_locked": true
+}

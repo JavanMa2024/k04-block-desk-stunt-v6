@@ -1,0 +1,395 @@
+{
+  "title": "积木桌面大冒险",
+  "category": "kart",
+  "cartridge_id": "K04_block_desk_stunt",
+  "code": "K04",
+  "tagline": "巨人书房玩具城 · 低模积木特技光门超频赛",
+  "world_bible": "巨人书房里的积木玩具城苏醒，三位车手在书桌赛道上用飞跃、翻转与光门把速度拼到极限。",
+  "visual_identity": {
+    "palette_theme": "晴空蓝窗 · 原木书桌 · 红黄积木",
+    "lookdev_site": "bridge",
+    "default_mood": "day",
+    "ui_family_hint": "活力卡通",
+    "ui_layout_variant": "corner_float"
+  },
+  "world_backdrop": {
+    "archetype": "diorama_room_bounds",
+    "horizon_silhouette": "远处由巨人书房的墙面、错落书架、窗框、堆叠书本、台灯、玩具收纳箱与文具剪影围成360°不规则边界；窗外是晴空与云朵，室内没有笔直齐平的海平线。",
+    "use_water_surface": false,
+    "lower_abyss_or_ground": "赛道外围是暖色木桌台面，散落橡皮屑、彩色积木、书本、胶带与文具；高架下方为书堆和桌面，不生成水面。"
+  },
+  "rail_and_edge_style": {
+    "archetype": "lego_brick_curb",
+    "curb_description": "路肩采用红黄相间的凸点积木路缘，块体以硬面切角拼装；普通路段高度约0.28m，观景段使用不超过0.35m的低矮通透积木导轨，绝不设置遮挡视野的高墙。",
+    "passage_feature": "中段设置约94m的半封闭彩色积木彩虹门廊，顶部由间隔横梁和彩色拱片组成，入口与出口均为底部彻底镂空的开放式倒U形拱门；门廊前后衔接直尺高架桥。"
+  },
+  "track_sections": [
+    {
+      "t_range": [
+        0.0,
+        0.12
+      ],
+      "zone_type": "grand_start_plaza",
+      "name": "积木堡发车广场",
+      "left_rule": "clustered_settlement",
+      "right_rule": "open_vista",
+      "note": "14m宽发车直道，左侧为积木堡与书脊看台，右侧打开为窗景和书桌远景；起跑线前保留充足加速距离。"
+    },
+    {
+      "t_range": [
+        0.12,
+        0.24
+      ],
+      "zone_type": "teaching_bend",
+      "name": "橡皮擦教学弯",
+      "left_rule": "open_vista",
+      "right_rule": "clustered_settlement",
+      "note": "12m宽的第一处教学弯，设置三块折纸双箭头牌和宽缓冲区；弯心适合练习漂移，出口保留0.35s短喷窗口，随后进入第一座主极性门。"
+    },
+    {
+      "t_range": [
+        0.24,
+        0.38
+      ],
+      "zone_type": "stunt_split",
+      "name": "直尺跳台与一号立交",
+      "left_rule": "open_vista",
+      "right_rule": "open_vista",
+      "note": "10m宽直尺跨桥从发车直道上方跨越，形成第一处立交；右侧短跳可稳过低门并获得一档超频，左侧长跳可翻转穿过高门并直接拉满Lv.3。"
+    },
+    {
+      "t_range": [
+        0.38,
+        0.46
+      ],
+      "zone_type": "rainbow_gallery",
+      "name": "彩虹积木门廊",
+      "left_rule": "dense_block_wall",
+      "right_rule": "dense_block_wall",
+      "note": "约94m的半封闭通过段，路面收窄至9m；彩色拱片和横梁形成连续节奏，入口、出口和中央门洞均保持完全畅通。"
+    },
+    {
+      "t_range": [
+        0.46,
+        0.6
+      ],
+      "zone_type": "tower_spiral",
+      "name": "铅笔塔螺旋",
+      "left_rule": "tower_core",
+      "right_rule": "open_vista",
+      "note": "8m宽的铅笔塔螺旋爬升与回落段，内侧为铅笔塔核心，外侧可看到书桌远景；拼装机械手在固定节拍扫过外侧路线，主极性门位于螺旋出口。"
+    },
+    {
+      "t_range": [
+        0.6,
+        0.72
+      ],
+      "zone_type": "catchup_split",
+      "name": "书堆下层追赶线",
+      "left_rule": "narrow_shortcut",
+      "right_rule": "wide_safe_route",
+      "note": "下层窄线约6m宽、比上层安全线短约35m，但有弹簧玩偶和窄桥风险，并设一座主极性门；上层安全线约10m宽、无跳台，适合稳健保速。"
+    },
+    {
+      "t_range": [
+        0.72,
+        0.84
+      ],
+      "zone_type": "double_overpass",
+      "name": "直尺高架二号立交",
+      "left_rule": "open_vista",
+      "right_rule": "open_vista",
+      "note": "11m宽的直尺高架从书堆追赶线上方跨越，形成第二处立交；桥面刻度作为速度参照，落地后可直接衔接长跳。"
+    },
+    {
+      "t_range": [
+        0.84,
+        0.93
+      ],
+      "zone_type": "long_jump",
+      "name": "卷笔刀长跳",
+      "left_rule": "open_vista",
+      "right_rule": "clustered_settlement",
+      "note": "10m宽的卷笔刀起跳坡提供第二处高台腾空门；长跳可做360°翻转并穿过高门，短跳则落在安全平台但错过高门。"
+    },
+    {
+      "t_range": [
+        0.93,
+        1.0
+      ],
+      "zone_type": "final_sprint",
+      "name": "城堡冲刺直道",
+      "left_rule": "grandstand_cluster",
+      "right_rule": "open_vista",
+      "note": "最终冲刺点位于卷笔刀长跳落地后，14m宽直道约82m；30m处设置最后一座主极性门，剩余距离用于把Lv.3超频和落地大喷保持到积木堡终点。"
+    }
+  ],
+  "art_direction": {
+    "style": "硬面低多边形积木折纸美学；地形、建筑、岩石和车辆使用清晰Flat Shading几何切面，材质干爽哑光，roughness控制在0.58至0.85。积木凸点、折纸折痕、书本页边和直尺刻度作为主要细节，不使用写实贴图或大面积镜面塑料。",
+    "lighting": "晴朗白天，巨人书房窗外的平行阳光从高角度斜射，窗格投影划过积木凸钉、直尺刻度和书本页边；使用柔和天光与暖色桌面反弹光，雾效仅保留极轻的室内空气透视，发光只集中于灯头、光门和道具魔方。",
+    "palette": {
+      "primary": "#ef4444",
+      "secondary": "#facc15",
+      "accent": "#22c55e",
+      "sky": "#60a5fa",
+      "road": "#4b5563",
+      "ground": "#e2d5b5",
+      "curb_a": "#ef4444",
+      "curb_b": "#facc15",
+      "terrain_low": "#e2d5b5",
+      "terrain_high": "#93c5fd",
+      "water": "#38bdf8",
+      "water_usage": "仅作为窗玻璃、光门和能量装饰的辅色，不生成水面。"
+    }
+  },
+  "ui_direction": {
+    "theme": "玩具矢量贴纸风格，采用圆角积木卡片、粗描边、凸点进度格和折纸箭头；所有选项使用卡片、拨片开关或积木按钮，不使用原生表单和下拉框。",
+    "menu_layout": "采用四角岛屿式布局：中央为3D互动车库，左上放标题与卡带标识，左下放车手和赛车卡片，右上放模式、圈数与难度卡片，右下放开始按钮；车库背景保持可旋转观察。",
+    "hud_layout": "顶部遥测带集中显示排名、圈数、速度、氮气、道具位、小地图和OVERDRIVE Lv.1至Lv.3徽章；超频进度用积木凸点逐格点亮，腾空时屏幕中央显示“按 SPACE 炫技!”胶囊。",
+    "pause_layout": "暂停界面使用左右分栏卡片：左栏为继续、重开和返回车库，右栏为操作说明、音量与画面设置；背景保留赛道定格画面。"
+  },
+  "gameplay_loop": {
+    "core_decision": "玩家必须在短跳稳过低门与长跳翻转穿高门之间取舍：短跳风险低、只升一档；长跳可直达Lv.3并补满氮气，但可能错过光门或落地失败。连续7秒未穿门或未完成特技会掉一档，因此路线必须持续主动切线。",
+    "drift_and_boost": "轻量化特技档极速为30.8、起步增压倍率1.82、抓地13.5、漂移抓地倍率0.52、基础偏航1.92；漂移蓄能达到0.65s、1.4s、2.4s时松开，分别触发短喷、中喷和大喷。腾空高度超过0.65m后按Space或E触发0.55s的bodyGroup 360°翻转，成功落地才结算+0.65格氮气、1.35x落地弹射加速1.1s和“空中特技! +500”。",
+    "items_and_skills": [
+      "弹簧震波：在车后放置弹簧玩偶，6m范围内追击车辆被弹起并短暂失去抓地。",
+      "橡皮护盾：生成4s橡皮擦护盾，可抵消一次碰撞、弹簧或铅笔火箭效果。",
+      "铅笔火箭：沿前方直线飞行约60m，命中后让目标旋转1.2s并降低速度。"
+    ],
+    "rivals_and_difficulty": "同场由玩家与2名AI车手组成3车竞速。轻松档AI极速约为玩家的94%，约60%主动穿门、30%尝试特技，几乎不走下层追赶线；高手档AI极速为100%，约90%主动穿门、75%完成特技，会根据位置选择短跳或长跳，并利用书堆下层追赶线维持Lv.3。"
+  },
+  "tracks": [
+    {
+      "id": "track_1",
+      "name": "积木堡直尺铅笔塔",
+      "theme": "巨人书房桌面上的double_overpass_coaster立体赛道，从积木堡出发，经直尺跳台、彩虹积木门廊和铅笔塔螺旋，再通过书堆追赶线、直尺高架与卷笔刀长跳返回城堡；包含短跳低门与长跳高门的可见取舍。",
+      "length_m": 1180,
+      "laps": 3,
+      "weather": "sun"
+    }
+  ],
+  "assets": {
+    "drivers": [
+      {
+        "id": "driver_1",
+        "name": "阿榫",
+        "trait": "沉稳可靠、擅长观察刻度与路线，落地判断准确。",
+        "appearance": "原创方块积木人，方头与楔形躯干；戴黄色工程安全帽，不戴护目镜，帽檐有绿色积木凸点徽章。穿青绿色工装赛车服、橙色护膝和反光条，腰间挂小型扳手挂件，整体偏稳健均衡。"
+      },
+      {
+        "id": "driver_2",
+        "name": "栗芽",
+        "trait": "机敏跳脱、喜欢冒险抄近线，空中动作干净利落。",
+        "appearance": "原创方块积木人，薄荷绿短发配白色星形发卡，不戴头盔和护目镜；穿珊瑚色短款赛车夹克、白色高腰赛车裤和青绿色手套，肩部有黄色闪电贴布，整体轻巧灵活。"
+      },
+      {
+        "id": "driver_3",
+        "name": "雷拓",
+        "trait": "张扬自信、偏爱长跳与最高速度，失误后仍会立刻再试。",
+        "appearance": "原创方块积木人，反戴钴蓝色棒球帽并配红色耳麦，不戴护目镜；穿黑白色拼接赛车服、荧光绿速度条纹和紫色赛车靴，胸口有积木凸点闪电徽章，整体强调极速。"
+      }
+    ],
+    "karts": [
+      {
+        "id": "kart_body_1",
+        "name": "榫卯漫游者",
+        "handling": "均衡",
+        "appearance": "红色哑光烤漆的一体式紧凑敞篷复古小跑车轮廓，车头为圆润但以折面表现的短长鼻，配双圆暖白大灯、镀铬横条格栅、奶油色涂装拉花、棕色缝线皮革座椅、仪表盘和防滚架；车尾有镀铬双排气与积木凸点徽章。车身四角各有一个清晰深凹、底部敞开的折面半圆轮拱（∩），独立宽胎嵌入后严丝合缝。主题装饰为奶油色赛车条纹、镀铬防滚架和车尾积木挂件。"
+      },
+      {
+        "id": "kart_body_2",
+        "name": "栗子弹跳号",
+        "handling": "灵巧",
+        "appearance": "亮黄色与钴蓝色撞色的一体式紧凑流线运动敞篷街车轮廓，俯冲式折面车头配犀利狭长LED灯组，车门简洁收腰，车尾为高耸立体大尾翼；车内使用青绿色缝线皮革座椅和拉丝金属仪表台，侧面有弹簧形短排气管与星形发卡挂件。车身四角各有一个清晰深凹、底部敞开的折面半圆轮拱（∩），独立宽胎嵌入后严丝合缝。主题装饰为高尾翼、弹簧排气和高饱和棋盘格潮牌涂装。"
+      },
+      {
+        "id": "kart_body_3",
+        "name": "雷拓双涡轮",
+        "handling": "极速",
+        "appearance": "紫色哑光烤漆与荧光绿速度条纹的一体式宽体肌肉敞篷跑车轮廓，霸气肌肉车头配矩形LED灯和拉丝金属进气格栅，车尾装有双联巨型涡轮喷口、立体镀铬排气管与宽大尾翼；座舱使用黑色缝线皮革座椅和金属仪表台。车身四角各有一个清晰深凹、底部敞开的折面半圆轮拱（∩），独立宽胎嵌入后严丝合缝。主题装饰为双联涡轮、镀铬排气、荧光速度条纹和尾翼端板。"
+      }
+    ],
+    "landmarks": [
+      {
+        "id": "landmark_1",
+        "name": "积木堡",
+        "appearance": "由红、黄、蓝、绿积木模块堆成的多层玩具城堡，包含凸点塔楼、彩色城垛、开放式拱门和顶部旋转积木旗帜；城堡底部与发车广场相连，是起终点的主要视觉锚点。"
+      },
+      {
+        "id": "landmark_2",
+        "name": "直尺跨桥",
+        "appearance": "横跨书桌的巨型黄色直尺桥，桥面保留清晰刻度与数字，蓝色积木桥墩支撑两端；桥身从发车直道上方跨越，形成第一处立体立交。"
+      },
+      {
+        "id": "landmark_3",
+        "name": "铅笔塔",
+        "appearance": "由多支彩色铅笔围绕卷笔刀核心拼成的螺旋高塔，铅笔木纹、六角笔杆和削尖笔尖形成强烈竖向轮廓；塔顶有旋转卷笔刀齿轮，赛道沿塔身盘旋上升再回落。"
+      }
+    ],
+    "prop_cast": {
+      "prop_building_1": "积木堡主楼，采用红黄蓝三色凸点模块、开放式拱窗和阶梯式城垛。",
+      "prop_building_2": "卷笔刀动力塔，双层高挑结构，顶部有缓慢旋转的积木齿轮和透明削屑仓。",
+      "prop_start_arch": "红黄蓝三色积木起跑拱门，采用开放式倒U形独立双柱与弧顶横梁，双柱脚之间底部彻底镂空。",
+      "prop_grandstand_1": "书脊阶梯看台，以不同颜色的书脊组成阶梯，座位为橡皮擦块和积木凸点。",
+      "prop_cottage_a": "积木小屋，采用模块化墙体、斜折屋顶和凸点烟囱，契合玩具城主题。",
+      "prop_cottage_tall": "三角板钟楼，以三角板和量角器拼成高挑观测柱，顶部悬挂积木钟摆。",
+      "prop_tunnel_portal": "彩虹积木门廊入口，采用开放式倒U形独立双侧拱壁，底部彻底镂空。",
+      "prop_bridge_arch": "直尺拱桥结构段，以刻度直尺作桥面、蓝色积木拱肋作支撑。",
+      "prop_bridge_tower": "铅笔束双柱桥塔，两组六角铅笔束作为桥塔柱，顶部以橡皮筋卷筒连接。",
+      "prop_dock_1": "透明胶带悬空栈道，以胶带卷和透明胶带条构成悬空平台，不设置水面。",
+      "prop_ramp_1": "直尺弧形起跳坡，坡面保留刻度，末端以彩色积木楔块形成清晰起跳唇。",
+      "prop_itembox_1": "发光旋转积木魔方，半透明彩色立方体内部悬浮凸点核心。",
+      "prop_lamp_1": "台灯式路灯，灯杆为哑光积木柱且不发光，仅独立灯头发光。",
+      "prop_bunting_arch": "彩虹积木光门架，采用开放式倒U形独立双立柱与彩色弧顶，不使用木头彩旗。",
+      "prop_chevron_sign": "折纸立体双箭头导视牌，红黄双面箭头随弯道方向折叠成立体造型。",
+      "prop_tire_barrier": "橡皮擦缓冲墩，以粉色和蓝色橡皮擦块加积木连接件组成防撞护垛。",
+      "prop_tree_pine_1": "彩色铅笔树塔，以削尖的彩色铅笔和卷笔屑层叠成高挑竖向体。",
+      "prop_tree_broad_1": "折纸书页树，以折叠书页形成宽冠树冠，树干为铅笔杆。",
+      "prop_tree_blossom": "图钉晶簇，以彩色图钉和透明积木颗粒形成发光点缀体。",
+      "prop_bush_1": "橡皮屑灌木，由粉色、蓝色和白色橡皮屑团块组成低矮地被。",
+      "prop_rock_1": "卷笔屑岩块，以卷曲木屑和折面纸团构成地形岩块。",
+      "prop_cliff_slab": "堆叠书本崖壁，以不同尺寸的字典、笔记本和书脊形成阶梯状基座。",
+      "prop_balloon_1": "彩色折纸热气球，以折纸气囊和积木吊篮组成高空悬浮物。",
+      "prop_blimp_1": "纸飞艇，以折纸艇身、铅笔杆尾翼和积木螺旋桨组成高空大型飞行器。",
+      "prop_billboard_1": "手绘贴纸广告牌，以硬纸板为底、彩色贴纸和积木凸点组成赛道广告牌。",
+      "prop_banner_post": "三角尺旗杆，以铅笔杆作立柱、三角尺作旗面，并带小型导视灯。",
+      "prop_stall_1": "贴纸补给亭，以纸盒墙体、胶带卷屋顶和积木货架组成路边补给小摊。",
+      "prop_crates_1": "积木零件盒与散落凸点货堆，包含透明零件盒、彩色积木块、齿轮和连接件。",
+      "prop_vista_peak_1": "书堆山，以多层字典、画册和笔记本堆成远景主峰。",
+      "prop_vista_mesa_1": "字典台地，以厚重字典和书脊形成远景宽幅台地。",
+      "prop_vista_arch_far": "书架拱廊，以高耸书架、书脊拱洞和错落书堆组成远景建筑群剪影。",
+      "prop_vista_spire_1": "台灯塔，以巨型台灯支架和灯罩形成远景高耸尖塔。",
+      "prop_skyline_tower_a": "巨型书架塔，以多层书架、书脊和积木连接梁组成中远景垂直地标。",
+      "prop_skyline_tower_b": "双联卷笔刀齿轮塔，以两座卷笔刀动力塔和中央齿轮连廊组成远景复合巨构。"
+    }
+  },
+  "art_style": {
+    "id": "S4_lowpoly_block",
+    "name": "积木折纸 · 硬面低多边形（Low-Poly / Block Craft）",
+    "three_material_rule": "Three.js场景与地形、岩石、建筑启用清爽Flat Shading几何切面质感（flatShading: true或低频锐利棱面法线），材质干爽哑光（roughness 0.58至0.85），光照清晰凸显切面层次。",
+    "concept_style_prompt": "极高辨识度硬面低多边形、玩具积木、折纸手作3D美学，类似《纪念碑谷》《乐高 2K 竞速》《纸片马力欧》的风格参照；使用干净利落的几何切面光影、积木颗粒、折痕结构与清新建筑几何美感，不复制任何现成角色、标识或赛道。"
+  },
+  "vehicle_archetype": "硬面低多边形拼装积木玩具战车（清晰几何切面、积木凸点与撞色块拼搭）",
+  "cartridge_palette": {
+    "road_main": "#4b5563",
+    "curb_a": "#ef4444",
+    "curb_b": "#facc15",
+    "terrain_low": "#e2d5b5",
+    "terrain_high": "#93c5fd",
+    "water": "#38bdf8",
+    "sky_top": "#60a5fa",
+    "accent": "#22c55e"
+  },
+  "gameplay_mode": {
+    "id": "M4_stunt_gates",
+    "name": "特技飞跃与极性光门超频赛",
+    "twist_rules": {
+      "stunt_key": "Space 空中360°特技翻转+落地大喷",
+      "gates": "极性积木彩虹光门叠加 Overdrive Lv.1~Lv.3",
+      "win_condition": "3圈竞速，靠特技与光门维持Lv.3超频夺冠"
+    },
+    "overdrive_rules": {
+      "max_level": 3,
+      "speed_bonus_per_level": 0.06,
+      "max_speed_bonus": 0.18,
+      "main_gate": "正确穿越主极性门立即+1档。",
+      "high_gate": "正确穿越高台腾空门直接拉满Lv.3并奖励整格氮气。",
+      "decay": "连续7秒未穿门或未成功完成特技，平滑降低1档；成功特技落地会重置衰减计时。"
+    },
+    "air_trick_rules": {
+      "trigger": "腾空高度>0.65m时按Space或E。",
+      "animation": "bodyGroup执行0.55s的360°俯仰或侧滚翻转，不改变车轮与落地姿态。",
+      "landing_reward": "成功落地后+0.65格氮气、1.35x落地弹射加速1.1s，并显示“空中特技! +500”。"
+    },
+    "gate_rules": {
+      "count_per_lap": "每圈8座，包含6座主极性门和2座高台腾空门。",
+      "main_colors": "青色与金色发光拱门。",
+      "gate_collision": "门柱具有清晰实体碰撞，中央门洞完全畅通。"
+    }
+  },
+  "handling_profile": {
+    "id": "light_stunt",
+    "name": "轻盈飞跃特技档",
+    "top_speed": 30.8,
+    "launch_mult": 1.82,
+    "grip": 13.5,
+    "drift_grip_mult": 0.52,
+    "base_yaw": 1.92,
+    "drift_tiers_s": [
+      0.65,
+      1.4,
+      2.4
+    ],
+    "cam_back": 6.0,
+    "cam_height": 3.1,
+    "cam_fov": 60,
+    "desc": "轻量化腾空抛物线与敏捷转向，落地加速衔接干脆，适合跳台飞跃与动态机关躲避赛"
+  },
+  "vfx_signature": {
+    "signature": "多彩立方体像素积木尾迹、彩虹几何星环与空中特技彩块爆裂",
+    "colors": {
+      "primary": "#ef4444",
+      "secondary": "#facc15",
+      "accent": "#3b82f6"
+    }
+  },
+  "audio_signature": {
+    "genre": "明快8-bit芯片音乐融合玩具打击乐",
+    "menu_bpm": 118,
+    "race_bpm": 136,
+    "engine_timbre": "清脆复古街机合成引擎",
+    "signature_sfx": "卡扣、弹簧与落地木桌共鸣"
+  },
+  "ui_lock": {
+    "paradigm_id": "nintendo_toy_vector",
+    "layout_id": "corner_island",
+    "hud_archetype": "hud_arcade_top_telemetry",
+    "pause_archetype": "pause_split_two_column_card"
+  },
+  "staging_lock": {
+    "corridor_archetype": "S_macro_playground",
+    "use_water_surface": false,
+    "skyline_mode": "diorama_room_bounds",
+    "mountain_ring_mode": "none",
+    "tunnel_style": "彩色积木彩虹门廊与直尺高架桥"
+  },
+  "track_profile_version": 1,
+  "track_detail": {
+    "route": "积木堡→直尺跳台→铅笔塔",
+    "animated_assets": "弹簧玩偶、卷笔刀、拼装机械手",
+    "lighting": "窗格投影划过凸钉与刻度",
+    "choice": "短跳稳过低门，长跳翻转穿高门叠超频",
+    "hud": "积木凸点逐格点亮",
+    "effects": "彩砖沿起跳抛物线散落",
+    "sound": "卡扣、弹簧与落地木桌共鸣",
+    "teaching_turn": "t=0.12至0.24的橡皮擦教学弯。",
+    "drift_exit_window": "教学弯出口设置0.35s短喷窗口，并在弯后放置第一座主极性门。",
+    "catchup_route": "t=0.60至0.72的书堆下层追赶线，窄而短约35m，含弹簧玩偶与主极性门。",
+    "final_sprint": "t=0.93起的城堡冲刺直道，约82m，30m处有最后一座主极性门。",
+    "gate_layout": "每圈8座门：教学弯后主门、直尺短跳低门、直尺长跳高门、彩虹门廊主门、铅笔塔主门、书堆追赶线主门、卷笔刀长跳高门、最终冲刺主门。",
+    "overpass_layout": "直尺跨桥从发车直道上方跨越，直尺高架从书堆追赶线上方跨越，形成double_overpass_coaster。"
+  },
+  "implementation_acceptance": {
+    "gate_counting": "穿门判定使用上一帧到当前帧的线段与门平面交点；交点必须位于门洞内且方向点积大于0。同一圈同一座门只计一次，反向穿门、撞柱或从门外绕过不计分；进入新一圈后重新启用。",
+    "stunt_settlement": "只有腾空高度>0.65m时才允许触发；bodyGroup完成0.55s的360°翻转并且车辆正常落地后，才增加stuntsLanded并发放氮气、弹射加速和分数。空中完成但未落地不结算。",
+    "retry": "翻转未完成、落地姿态失败、碰撞或出界时不发放奖励，也不锁定后续尝试；玩家可在下一座跳台重新尝试，或按重置键回到最近跳台检查点重试。",
+    "overdrive": "overdriveLevel范围为0至3；主极性门+1档，高台腾空门直接设为3档并补满氮气；连续7秒未穿门或未成功特技则降低1档，最高巡航极速加成18%。",
+    "debug_contract": {
+      "entry": "window.__RACE_DEBUG__.stats()",
+      "required_fields": [
+        "gameMode",
+        "overdriveLevel",
+        "stuntsLanded",
+        "gatesCleared"
+      ],
+      "gameMode": "M4_stunt_gates",
+      "field_rules": {
+        "overdriveLevel": "当前超频等级整数，范围0至3。",
+        "stuntsLanded": "已完成360°翻转并成功落地的特技次数。",
+        "gatesCleared": "按正确方向、正确门洞且每圈每门仅计一次的有效穿门次数。"
+      }
+    },
+    "validation": "验收时必须能观察到短跳低门与长跳高门的路线取舍；跳台穿门仅在正确穿越时计一次，落地才结算特技，失败后可重新尝试，并核对overdriveLevel、stuntsLanded和gatesCleared。"
+  },
+  "originality_guardrails": "所有角色、车辆、标识、赛道和道具均为原创；仅使用通用积木凸点、折纸和文具几何，不复刻任何现成品牌角色、车辆、徽标、印刷图案或赛道。三位车手采用不同头饰、发型与赛车服，三辆赛车采用不同车身大轮廓、主色和机械配件；不使用同模低幼脸、方程式长鼻或平铺整块底板。"
+}

@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>积木桌面大冒险</title>
+  <link rel="stylesheet" href="./art/ui_tokens.css">
+  <link rel="stylesheet" href="./style.css">
+  <script type="importmap">{"imports":{"three":"./vendor/three.module.js","three/addons/":"./vendor/addons/"}}</script>
+</head>
+<body data-phase="loading">
+  <canvas id="game"></canvas>
+
+  <div id="loading">
+    <img class="loading-logo" src="./art/ui_logo.png" alt="积木桌面大冒险">
+    <div class="loading-bricks"><i></i><i></i><i></i><i></i></div>
+    <p>正在拼装赛道…</p>
+    <progress max="1" value="0"></progress>
+  </div>
+
+  <section id="menu" aria-label="主菜单">
+    <section class="island brand-island">
+      <img class="menu-logo" src="./art/ui_logo.png" alt="积木桌面大冒险">
+      <div id="track-cards" aria-label="赛道选择"></div>
+    </section>
+
+    <nav class="island tools-island" aria-label="工具">
+      <button class="ui-btn ui-icon" data-action="mute" title="静音" aria-label="静音"><svg viewBox="0 0 24 24"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path class="sound" d="M16 8c1.3 1.1 1.3 6.8 0 8M18.5 5.5c3 2.8 3 10.2 0 13"/></svg></button>
+      <button class="ui-btn ui-icon" data-action="weather" id="mood-button" title="切换室内光影" aria-label="切换室内光影"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M19.1 4.9L17 7M7 17l-2.1 2.1"/></svg></button>
+      <button class="ui-btn ui-icon" data-action="cruise" title="巡游" aria-label="巡游"><svg viewBox="0 0 24 24"><path d="M4 12a8 8 0 0 1 14-5l2-2v7h-7l2-2a5 5 0 0 0-8 2M20 12a8 8 0 0 1-14 5l-2 2v-7h7l-2 2a5 5 0 0 0 8-2"/></svg></button>
+      <button class="ui-btn ui-icon" data-action="reset-camera" title="重置镜头" aria-label="重置镜头"><svg viewBox="0 0 24 24"><path d="M5 7h3l2-3h4l2 3h3v12H5z"/><circle cx="12" cy="13" r="4"/></svg></button>
+      <button class="ui-btn ui-icon" data-action="ftue-open" title="剧情与新手引导" aria-label="剧情与新手引导"><svg viewBox="0 0 24 24"><path d="M4 5c3-1 5-.6 8 1 3-1.6 5-2 8-1v14c-3-1-5-.6-8 1-3-1.6-5-2-8-1zM12 6v14"/></svg></button>
+    </nav>
+
+    <section class="island roster-island">
+      <div id="driver-cards" aria-label="车手与座驾"></div>
+    </section>
+
+    <section class="island launch-island">
+      <div class="difficulty" id="difficulty" aria-label="难度"></div>
+      <button class="ui-btn ui-primary" data-action="start"><span>开始比赛</span></button>
+      <div class="best" id="best-lap">最佳圈 --:--.---</div>
+    </section>
+  </section>
+
+  <section id="hud" aria-label="赛中界面">
+    <div class="map-island"><canvas id="minimap" width="220" height="220"></canvas></div>
+    <div class="topbar">
+      <div class="telemetry pos"><small>名次</small><b id="hud-pos">1</b><span>/ <i id="hud-total">3</i></span></div>
+      <div class="telemetry lap"><small>圈数</small><b id="hud-lap">1</b><span>/ <i id="hud-laps">3</i></span></div>
+      <div class="telemetry time"><small>计时</small><span id="hud-time">00:00.000</span><em>最佳 <i id="hud-best">--</i></em></div>
+    </div>
+    <div class="ranking-island"><h3>实时排名</h3><div id="hud-rankings"></div></div>
+
+    <div class="tactics">
+      <div class="slot item"><span class="slot-frame"><b id="hud-item-icon">＋</b></span><span id="hud-item-name">无道具</span><kbd>E</kbd></div>
+      <div class="slot shield"><span class="slot-frame"><b>盾</b></span><span id="hud-shield">护盾就绪</span><kbd>Q</kbd></div>
+      <div class="slot skill"><span class="slot-frame"><b>技</b></span><span id="hud-skill">专属技能</span><em id="hud-skill-fill"></em><kbd>X</kbd></div>
+    </div>
+
+    <div class="speedo">
+      <div class="od-badge" id="hud-od"><small>OVERDRIVE</small><b>Lv.0</b><i></i><i></i><i></i></div>
+      <div class="gauge">
+        <svg class="gauge-arc" viewBox="0 0 220 220"><path class="track" d="M38 170A86 86 0 1 1 182 170"/><path class="value" id="hud-speed-arc" d="M38 170A86 86 0 1 1 182 170"/></svg>
+        <img class="gauge-frame" src="./art/ui_gauge_frame.png" alt="">
+        <div class="speed"><b id="hud-speed">0</b><span>km/h</span></div>
+      </div>
+      <div class="nitro" id="hud-nitro"><img src="./art/ui_nitro_icon.png" alt=""><i></i><i></i><i></i><span>SPACE 氮气!</span></div>
+      <div class="driftbar"><i id="hud-drift"></i></div>
+    </div>
+    <div id="banner"></div>
+    <div id="air-hint">按 SPACE / F 炫技!</div>
+    <div id="wrong-way">⚠ 逆行！请立即掉头</div>
+    <div id="tutorial"></div>
+    <div class="keys"><kbd>WASD</kbd>驾驶 <kbd>Shift</kbd>漂移 <kbd>Space</kbd>氮气/特技 <kbd>F</kbd>特技 <kbd>E</kbd>道具 <kbd>Q</kbd>护盾 <kbd>X</kbd>技能</div>
+  </section>
+  <div id="overhead-ranks"></div>
+  <div id="countdown"></div>
+
+  <section id="pause-overlay" class="overlay">
+    <div class="pause-card">
+      <img class="crest" src="./art/ui_header_crest.png" alt="">
+      <div class="pause-left">
+        <h2>比赛暂停</h2>
+        <div class="pit-title">积木堡直尺铅笔塔</div>
+        <div class="pit-stats"><div><small>当前名次</small><b id="pause-rank">1</b></div><div><small>当前圈数</small><b id="pause-lap">1/3</b></div><div><small>最佳圈</small><b id="pause-best">--</b></div></div>
+        <div class="quick-keys"><span><kbd>WASD</kbd> 驾驶</span><span><kbd>Shift</kbd> 漂移</span><span><kbd>Space</kbd> 氮气 / 特技</span><span><kbd>E Q X</kbd> 道具 / 护盾 / 技能</span></div>
+      </div>
+      <div class="pause-right">
+        <h3>准备好继续了吗？</h3>
+        <button class="ui-btn ui-primary" data-action="resume"><span>继续比赛</span></button>
+        <div class="pause-secondary"><button class="ui-btn ui-secondary" data-action="restart"><span>重新开始</span></button><button class="ui-btn ui-secondary" data-action="menu"><span>返回车库</span></button></div>
+        <p class="route-tip">短跳稳过低门 +1 档；长跳翻转穿高门直达 Lv.3 并补满氮气。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="result-overlay" class="overlay">
+    <div class="result-card">
+      <img class="crest" src="./art/ui_header_crest.png" alt="">
+      <div class="result-rank" id="result-rank">1</div>
+      <h2 id="result-title">完赛！</h2>
+      <div id="result-list"></div>
+      <div class="result-gains" id="result-gains"></div>
+      <div class="result-actions"><button class="ui-btn ui-primary" data-action="restart"><span>再来一局</span></button><button class="ui-btn ui-secondary" data-action="next-difficulty" id="next-difficulty"><span>晋级挑战</span></button><button class="ui-btn ui-secondary" data-action="menu"><span>返回车库</span></button></div>
+    </div>
+  </section>
+
+  <section id="ftue-modal" class="overlay">
+    <div class="ftue-card">
+      <button class="ui-btn ui-secondary skip" data-action="ftue-close"><span>跳过</span></button>
+      <div id="ftue-page"></div>
+      <div class="ftue-nav"><button class="ui-btn ui-secondary" data-action="ftue-prev" id="ftue-prev"><span>上一步</span></button><button class="ui-btn ui-primary" data-action="ftue-next" id="ftue-next"><span>下一步</span></button></div>
+    </div>
+  </section>
+  <div id="toast"></div>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,264 @@
+{
+  "schema_version": "v11_staging_1.1",
+  "corridor_archetype": "S_macro_playground",
+  "corridor_name": "超大比例焦点单品 × 4 组饱满主题微缩沙盘聚落",
+  "corridor_desc": "饱满生动的巨型主题游乐台/微缩沙盘构图！围绕 4 处高辨识度成组聚落与 3 大 4K 主地标展开自然丰富的多层级微缩道具（积木城堡/书堆/玩具亭/看台/小树/路标/道具箱群），同时保留约 35% 干净观景视野绝不空荡！",
+  "terrain_mode": "clean_diorama_table",
+  "terrain_ground_rule": "continuous_hug",
+  "rail_profile": "lego_brick_curb",
+  "is_waterfront_boardwalk": false,
+  "water_profile": null,
+  "backdrop": {
+    "use_water_surface": false,
+    "is_waterfront_boardwalk": false,
+    "skyline_mode": "diorama_room_bounds",
+    "mountain_ring_mode": "none",
+    "forbid_flat_ocean": true,
+    "forbid_generic_mountain_rings": true,
+    "require_archipelago_horizon_break": false,
+    "note": "严禁铺设 4200m 大平海！；严禁套用 3 圈圆形 buildMountainRing，必须改建本局专属立体天际线剪影！"
+  },
+  "caps": {
+    "max_buildings": 32,
+    "max_trees": 68,
+    "max_rocks": 44,
+    "max_lamps": 24,
+    "max_sky_props": 5
+  },
+  "sections": [
+    {
+      "id": "sec_1",
+      "t_range": [
+        0.0,
+        0.16
+      ],
+      "zone_type": "grand_start_plaza",
+      "left_rule": "open_vista",
+      "right_rule": "clustered_settlement",
+      "width_mult": 1.14,
+      "left_rail_height_m": 0.35,
+      "right_rail_height_m": 0.55,
+      "allow_buildings_left": false,
+      "allow_buildings_right": true,
+      "allow_trees_left": false,
+      "allow_trees_right": true
+    },
+    {
+      "id": "sec_2",
+      "t_range": [
+        0.16,
+        0.38
+      ],
+      "zone_type": "diorama_mid_pocket",
+      "left_rule": "clustered_settlement",
+      "right_rule": "open_vista",
+      "width_mult": 1.04,
+      "left_rail_height_m": 0.52,
+      "right_rail_height_m": 0.32,
+      "allow_buildings_left": true,
+      "allow_buildings_right": false,
+      "allow_trees_left": true,
+      "allow_trees_right": false
+    },
+    {
+      "id": "sec_3",
+      "t_range": [
+        0.38,
+        0.52
+      ],
+      "zone_type": "enclosed_tunnel_canopy",
+      "left_rule": "tunnel_wall",
+      "right_rule": "tunnel_wall",
+      "width_mult": 0.96,
+      "left_rail_height_m": 0.65,
+      "right_rail_height_m": 0.65,
+      "allow_buildings_left": false,
+      "allow_buildings_right": false,
+      "allow_trees_left": false,
+      "allow_trees_right": false
+    },
+    {
+      "id": "sec_4",
+      "t_range": [
+        0.52,
+        0.74
+      ],
+      "zone_type": "focal_diorama_pocket",
+      "left_rule": "clustered_settlement",
+      "right_rule": "clustered_settlement",
+      "width_mult": 1.0,
+      "left_rail_height_m": 0.55,
+      "right_rail_height_m": 0.52,
+      "allow_buildings_left": true,
+      "allow_buildings_right": true,
+      "allow_trees_left": true,
+      "allow_trees_right": true
+    },
+    {
+      "id": "sec_5",
+      "t_range": [
+        0.74,
+        1.0
+      ],
+      "zone_type": "hero_landmark_sweep",
+      "left_rule": "open_vista",
+      "right_rule": "hero_focus",
+      "width_mult": 1.1,
+      "left_rail_height_m": 0.32,
+      "right_rail_height_m": 0.34,
+      "allow_buildings_left": false,
+      "allow_buildings_right": false,
+      "allow_trees_left": false,
+      "allow_trees_right": false
+    }
+  ],
+  "tunnels": [
+    {
+      "id": "tunnel_1",
+      "t_range": [
+        0.38,
+        0.52
+      ],
+      "style": "彩色积木彩虹门廊与直尺高架桥",
+      "clearance_height_m": 8.5
+    }
+  ],
+  "vista_clear_arcs": [
+    {
+      "t_range": [
+        0.0,
+        0.16
+      ],
+      "side": "left",
+      "side_sign": 1,
+      "clear_dist_m": 32.0,
+      "rule": "open_vista"
+    },
+    {
+      "t_range": [
+        0.16,
+        0.38
+      ],
+      "side": "right",
+      "side_sign": -1,
+      "clear_dist_m": 32.0,
+      "rule": "open_vista"
+    },
+    {
+      "t_range": [
+        0.74,
+        1.0
+      ],
+      "side": "left",
+      "side_sign": 1,
+      "clear_dist_m": 32.0,
+      "rule": "open_vista"
+    },
+    {
+      "t_range": [
+        0.74,
+        1.0
+      ],
+      "side": "right",
+      "side_sign": -1,
+      "clear_dist_m": 32.0,
+      "rule": "hero_focus"
+    }
+  ],
+  "clusters": [
+    {
+      "id": "cluster_1",
+      "t_anchor": 0.11,
+      "side": "right",
+      "side_sign": -1,
+      "zone_type": "grand_start_plaza",
+      "center": [
+        -129.7,
+        5.6,
+        22.6
+      ],
+      "radius_m": 28.0,
+      "layout_pattern": "diorama_showcase_districts",
+      "building_quota": 8,
+      "tree_quota": 13,
+      "facing_tangent": [
+        0.97,
+        0.243
+      ],
+      "note": "仅在此簇半径内按「1大+2中+3小」抱团摆放，簇外严禁溢出到观景留白走廊！"
+    },
+    {
+      "id": "cluster_2",
+      "t_anchor": 0.27,
+      "side": "left",
+      "side_sign": 1,
+      "zone_type": "diorama_mid_pocket",
+      "center": [
+        3.3,
+        18.7,
+        -110.0
+      ],
+      "radius_m": 28.0,
+      "layout_pattern": "diorama_showcase_districts",
+      "building_quota": 8,
+      "tree_quota": 13,
+      "facing_tangent": [
+        0.332,
+        -0.943
+      ],
+      "note": "仅在此簇半径内按「1大+2中+3小」抱团摆放，簇外严禁溢出到观景留白走廊！"
+    },
+    {
+      "id": "cluster_3",
+      "t_anchor": 0.63,
+      "side": "left",
+      "side_sign": 1,
+      "zone_type": "focal_diorama_pocket",
+      "center": [
+        110.5,
+        15.1,
+        1.1
+      ],
+      "radius_m": 28.0,
+      "layout_pattern": "diorama_showcase_districts",
+      "building_quota": 8,
+      "tree_quota": 13,
+      "facing_tangent": [
+        0.638,
+        -0.77
+      ],
+      "note": "仅在此簇半径内按「1大+2中+3小」抱团摆放，簇外严禁溢出到观景留白走廊！"
+    },
+    {
+      "id": "cluster_4",
+      "t_anchor": 0.63,
+      "side": "right",
+      "side_sign": -1,
+      "zone_type": "focal_diorama_pocket",
+      "center": [
+        154.8,
+        15.1,
+        37.9
+      ],
+      "radius_m": 28.0,
+      "layout_pattern": "diorama_showcase_districts",
+      "building_quota": 8,
+      "tree_quota": 13,
+      "facing_tangent": [
+        0.638,
+        -0.77
+      ],
+      "note": "仅在此簇半径内按「1大+2中+3小」抱团摆放，簇外严禁溢出到观景留白走廊！"
+    }
+  ],
+  "lamp_policy": {
+    "max_lamps": 24,
+    "placement_rule": "仅在发车广场、聚落簇边界与隧道出入口成组点缀，严禁沿整圈赛道每 20m 机械排队！"
+  },
+  "forbidden_code_patterns": [
+    "严禁写 for (let s = 0; s < world.L; s += 7..12) 全圈均匀插满建筑！",
+    "严禁写 while (tCount < 300) { const s = R() * world.L } 全圈随机撒树！",
+    "严禁在 vista_clear_arcs 指定侧的 32m 内放置任何建筑或高树！",
+    "严禁无视 backdrop.use_water_surface === false 偷铺 4200m 大平海！"
+  ]
+}

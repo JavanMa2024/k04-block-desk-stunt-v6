@@ -1,0 +1,1586 @@
+{
+  "kart_body_1": {
+    "id": "kart_body_1",
+    "kind": "kart_body",
+    "source": "hunyuan_3d",
+    "file": "models/kart_body_1.glb",
+    "showcase_file": "models/showcase/kart_body_1.glb",
+    "showcase_triangles": 180000,
+    "bytes": 2847276,
+    "triangles": 31995,
+    "anchors": {
+      "bbox_min": [
+        -0.5444,
+        0.0002,
+        -0.3045
+      ],
+      "bbox_max": [
+        0.5031,
+        0.4412,
+        0.2868
+      ],
+      "size": [
+        1.0475,
+        0.441,
+        0.5913
+      ],
+      "center": [
+        -0.0207,
+        0.2207,
+        -0.0089
+      ],
+      "front_axle_z": 0.1449,
+      "rear_axle_z": -0.1744,
+      "track_half_width": 0.5028,
+      "wheel_radius": 0.1235,
+      "seat_z": -0.0325,
+      "seat_floor": 0.0973
+    },
+    "sha256": "11065d3086e2ac4bd9b6bda6e711a9d973bb6dcd4ce0407cd19cb14bd7ed368a"
+  },
+  "kart_body_3": {
+    "id": "kart_body_3",
+    "kind": "kart_body",
+    "source": "hunyuan_3d",
+    "file": "models/kart_body_3.glb",
+    "showcase_file": "models/showcase/kart_body_3.glb",
+    "showcase_triangles": 179999,
+    "bytes": 3009928,
+    "triangles": 31992,
+    "anchors": {
+      "bbox_min": [
+        -0.2459,
+        0.0002,
+        -0.4864
+      ],
+      "bbox_max": [
+        0.2504,
+        0.3948,
+        0.6089
+      ],
+      "size": [
+        0.4963,
+        0.3946,
+        1.0953
+      ],
+      "center": [
+        0.0022,
+        0.1975,
+        0.0613
+      ],
+      "front_axle_z": 0.346,
+      "rear_axle_z": -0.2454,
+      "track_half_width": 0.2382,
+      "wheel_radius": 0.1533,
+      "seat_z": 0.0175,
+      "seat_floor": 0.087
+    },
+    "sha256": "8f49c4ca0a7f616189ec1d2dd597aafad5ad7e403cd2c1a68eb318b9d0dc9f03"
+  },
+  "kart_body_2": {
+    "id": "kart_body_2",
+    "kind": "kart_body",
+    "source": "hunyuan_3d",
+    "file": "models/kart_body_2.glb",
+    "showcase_file": "models/showcase/kart_body_2.glb",
+    "showcase_triangles": 180000,
+    "bytes": 2922448,
+    "triangles": 31997,
+    "anchors": {
+      "bbox_min": [
+        -0.623,
+        0.0001,
+        -0.2789
+      ],
+      "bbox_max": [
+        0.4897,
+        0.373,
+        0.283
+      ],
+      "size": [
+        1.1127,
+        0.373,
+        0.5619
+      ],
+      "center": [
+        -0.0666,
+        0.1865,
+        0.0021
+      ],
+      "front_axle_z": 0.1482,
+      "rear_axle_z": -0.1553,
+      "track_half_width": 0.5341,
+      "wheel_radius": 0.1044,
+      "seat_z": -0.0204,
+      "seat_floor": 0.0821
+    },
+    "sha256": "e7a76ba8e4a698772eedeaf9728e5447861d2d579b02364fe9f66e73aeb5c34d"
+  },
+  "landmark_2": {
+    "id": "landmark_2",
+    "kind": "landmark",
+    "source": "hunyuan_3d",
+    "file": "models/landmark_2.glb",
+    "bytes": 9518900,
+    "triangles": 150000,
+    "anchors": {
+      "bbox_min": [
+        -0.6251,
+        -0.0003,
+        -0.1839
+      ],
+      "bbox_max": [
+        0.4726,
+        0.5993,
+        0.1873
+      ],
+      "size": [
+        1.0977,
+        0.5996,
+        0.3711
+      ],
+      "center": [
+        -0.0763,
+        0.2995,
+        0.0017
+      ]
+    },
+    "sha256": "76d0f3faad699037517ce87da3bf62872cacd16c46e8b2632263e98f09e1a10a"
+  },
+  "landmark_1": {
+    "id": "landmark_1",
+    "kind": "landmark",
+    "source": "hunyuan_3d",
+    "file": "models/landmark_1.glb",
+    "bytes": 12332936,
+    "triangles": 150000,
+    "anchors": {
+      "bbox_min": [
+        -0.4297,
+        -0.0001,
+        -0.3229
+      ],
+      "bbox_max": [
+        0.2806,
+        0.8319,
+        0.2001
+      ],
+      "size": [
+        0.7104,
+        0.832,
+        0.523
+      ],
+      "center": [
+        -0.0746,
+        0.4159,
+        -0.0614
+      ]
+    },
+    "sha256": "8aaabee39d7e000355238252bc1ec67ea69d0d872dec4eab899678d1e43fc293"
+  },
+  "wheel_1": {
+    "id": "wheel_1",
+    "kind": "wheel",
+    "source": "hunyuan_3d",
+    "file": "models/wheel_1.glb",
+    "showcase_file": "models/showcase/wheel_1.glb",
+    "showcase_triangles": 45000,
+    "bytes": 1401332,
+    "triangles": 7996,
+    "anchors": {
+      "bbox_min": [
+        -0.5667,
+        0.0017,
+        -0.2601
+      ],
+      "bbox_max": [
+        0.5807,
+        1.1379,
+        0.2575
+      ],
+      "size": [
+        1.1475,
+        1.1361,
+        0.5176
+      ],
+      "center": [
+        0.007,
+        0.5698,
+        -0.0013
+      ],
+      "radius": 0.5737,
+      "thickness": 0.5176
+    },
+    "sha256": "37f75402c5abbd4e628114347432111e7787edca2ca469ce12977a7f42cc635a"
+  },
+  "landmark_3": {
+    "id": "landmark_3",
+    "kind": "landmark",
+    "source": "hunyuan_3d",
+    "file": "models/landmark_3.glb",
+    "bytes": 11402072,
+    "triangles": 150000,
+    "anchors": {
+      "bbox_min": [
+        -0.29,
+        0,
+        -0.313
+      ],
+      "bbox_max": [
+        0.298,
+        1.0309,
+        0.2795
+      ],
+      "size": [
+        0.588,
+        1.0309,
+        0.5926
+      ],
+      "center": [
+        0.004,
+        0.5154,
+        -0.0168
+      ]
+    },
+    "sha256": "53ac589944464b756f2744c58d0fd830ef8a791e0c9a3381945ee2a318f45924"
+  },
+  "prop_building_1": {
+    "id": "prop_building_1",
+    "kind": "prop",
+    "name": "积木堡主楼，采用红黄蓝三色凸点模块、",
+    "category": "architecture",
+    "source": "blender_visual_minimax:script:custom",
+    "file": "models/prop_building_1.glb",
+    "bytes": 3404712,
+    "triangles": 10660,
+    "anchors": {
+      "bbox_min": [
+        -4.65,
+        0,
+        -4.65
+      ],
+      "bbox_max": [
+        4.65,
+        8.5,
+        4.65
+      ],
+      "size": [
+        9.3,
+        8.5,
+        9.3
+      ],
+      "center": [
+        0,
+        4.25,
+        0
+      ]
+    },
+    "sha256": "7c6a01042008380f19ad8856de2e1a69c74318640bb5301a52ce527824309ff3"
+  },
+  "prop_building_2": {
+    "id": "prop_building_2",
+    "kind": "prop",
+    "name": "卷笔刀动力塔，双层高挑结构，顶部有缓",
+    "category": "architecture",
+    "source": "blender_visual_minimax:script:custom",
+    "file": "models/prop_building_2.glb",
+    "bytes": 3540368,
+    "triangles": 13394,
+    "anchors": {
+      "bbox_min": [
+        -3.7,
+        0,
+        -3
+      ],
+      "bbox_max": [
+        3.7,
+        11.5,
+        3
+      ],
+      "size": [
+        7.4,
+        11.5,
+        6
+      ],
+      "center": [
+        0,
+        5.75,
+        0
+      ]
+    },
+    "sha256": "0c96f0c4495055fa08278f39b49c7d921dcaec6c9d64f340f51fe52c8175dd0e"
+  },
+  "prop_start_arch": {
+    "id": "prop_start_arch",
+    "kind": "prop",
+    "name": "红黄蓝三色积木起跑拱门，采用开放式倒",
+    "category": "track_hero",
+    "source": "blender_visual_minimax:script:custom",
+    "file": "models/prop_start_arch.glb",
+    "bytes": 3415724,
+    "triangles": 3708,
+    "anchors": {
+      "bbox_min": [
+        -3.5165,
+        0,
+        -0.98
+      ],
+      "bbox_max": [
+        3.5165,
+        9.02,
+        0.98
+      ],
+      "size": [
+        7.033,
+        9.02,
+        1.96
+      ],
+      "center": [
+        0,
+        4.51,
+        0
+      ]
+    },
+    "sha256": "4c97420317874d3aae4fa87f86da7456d5ee6dd218a5984be088d38e0986eae6"
+  },
+  "prop_grandstand_1": {
+    "id": "prop_grandstand_1",
+    "kind": "prop",
+    "name": "书脊阶梯看台，以不同颜色的书脊组成阶",
+    "category": "architecture",
+    "source": "blender_visual_minimax:script:custom",
+    "file": "models/prop_grandstand_1.glb",
+    "bytes": 3799480,
+    "triangles": 14000,
+    "anchors": {
+      "bbox_min": [
+        -4.575,
+        0,
+        -2.9
+      ],
+      "bbox_max": [
+        4.575,
+        5.18,
+        2.9
+      ],
+      "size": [
+        9.15,
+        5.18,
+        5.8
+      ],
+      "center": [
+        0,
+        2.59,
+        0
+      ]
+    },
+    "sha256": "09f4811943f976229812d3d21ca218263b55e5b18ff797d8906c91ad4293b5ec"
+  },
+  "prop_cottage_a": {
+    "id": "prop_cottage_a",
+    "kind": "prop",
+    "name": "积木小屋，采用模块化墙体、斜折屋顶和",
+    "category": "architecture",
+    "source": "blender_visual_minimax:script:custom",
+    "file": "models/prop_cottage_a.glb",
+    "bytes": 4140080,
+    "triangles": 14000,
+    "anchors": {
+      "bbox_min": [
+        -3.6,
+        0,
+        -3.0086
+      ],
+      "bbox_max": [
+        3.6,
+        6.42,
+        3.0066
+      ],
+      "size": [
+        7.2,
+        6.42,
+        6.0151
+      ],
+      "center": [
+        0,
+        3.21,
+        -0.001
+      ]
+    },
+    "sha256": "9467814664ef8f63a70b6287f29c4f536b18f29297a22c998fe8471136feff5a"
+  },
+  "prop_cottage_tall": {
+    "id": "prop_cottage_tall",
+    "kind": "prop",
+    "name": "三角板钟楼，以三角板和量角器拼成高挑",
+    "category": "architecture",
+    "source": "blender_visual_minimax:script:custom",
+    "file": "models/prop_cottage_tall.glb",
+    "bytes": 3421112,
+    "triangles": 9844,
+    "anchors": {
+      "bbox_min": [
+        -3.85,
+        0,
+        -2
+      ],
+      "bbox_max": [
+        3.85,
+        12.5,
+        2
+      ],
+      "size": [
+        7.7,
+        12.5,
+        4
+      ],
+      "center": [
+        0,
+        6.25,
+        0
+      ]
+    },
+    "sha256": "b217e0c0d17adc1d5467890608999c7a5895574e7fa10be58a67655a4e2cd1e6"
+  },
+  "prop_tunnel_portal": {
+    "id": "prop_tunnel_portal",
+    "kind": "prop",
+    "name": "彩虹积木门廊入口，采用开放式倒U形独",
+    "category": "track_hero",
+    "source": "blender_visual_minimax:script:custom",
+    "file": "models/prop_tunnel_portal.glb",
+    "bytes": 3833640,
+    "triangles": 14000,
+    "anchors": {
+      "bbox_min": [
+        -3.89,
+        0,
+        -0.95
+      ],
+      "bbox_max": [
+        3.89,
+        8.2283,
+        0.95
+      ],
+      "size": [
+        7.78,
+        8.2283,
+        1.9
+      ],
+      "center": [
+        0,
+        4.1141,
+        0
+      ]
+    },
+    "sha256": "17620ebe47e0bd3c7b50966d1e1b89c3f016ecb1588c35c8423aa3b581dfdd11"
+  },
+  "prop_bridge_arch": {
+    "id": "prop_bridge_arch",
+    "kind": "prop",
+    "name": "直尺拱桥结构段，以刻度直尺作桥面、蓝",
+    "category": "architecture",
+    "source": "blender_visual_minimax:script:custom",
+    "file": "models/prop_bridge_arch.glb",
+    "bytes": 3414000,
+    "triangles": 10532,
+    "anchors": {
+      "bbox_min": [
+        -11,
+        0,
+        -2.7
+      ],
+      "bbox_max": [
+        11,
+        8.03,
+        2.7
+      ],
+      "size": [
+        22,
+        8.03,
+        5.4
+      ],
+      "center": [
+        0,
+        4.015,
+        0
+      ]
+    },
+    "sha256": "3912463d2e327ad0bfe190b25c56c85d83804ad694771e72674d7f9dea89a36e"
+  },
+  "prop_bridge_tower": {
+    "id": "prop_bridge_tower",
+    "kind": "prop",
+    "name": "铅笔束双柱桥塔，两组六角铅笔束作为桥",
+    "category": "architecture",
+    "source": "blender_visual_minimax:script:custom",
+    "file": "models/prop_bridge_tower.glb",
+    "bytes": 3701348,
+    "triangles": 4292,
+    "anchors": {
+      "bbox_min": [
+        -5.5237,
+        0,
+        -1.315
+      ],
+      "bbox_max": [
+        5.5237,
+        14,
+        1.315
+      ],
+      "size": [
+        11.0474,
+        14,
+        2.63
+      ],
+      "center": [
+        0,
+        7,
+        0
+      ]
+    },
+    "sha256": "20270fcd44f22ab74019780a212f04e94b8dc29618183463ebeaba2864e20fa7"
+  },
+  "prop_dock_1": {
+    "id": "prop_dock_1",
+    "kind": "prop",
+    "name": "透明胶带悬空栈道，以胶带卷和透明胶带",
+    "category": "architecture",
+    "source": "blender_visual_minimax:script:custom",
+    "file": "models/prop_dock_1.glb",
+    "bytes": 2740304,
+    "triangles": 5044,
+    "anchors": {
+      "bbox_min": [
+        -2.76,
+        0,
+        -0.76
+      ],
+      "bbox_max": [
+        2.76,
+        2.4,
+        0.76
+      ],
+      "size": [
+        5.52,
+        2.4,
+        1.52
+      ],
+      "center": [
+        0,
+        1.2,
+        0
+      ]
+    },
+    "sha256": "05bb3b2c8a151d0f39ebcdc08fd6137d22146dccda7bfba2189a642e6ba5769e"
+  },
+  "prop_ramp_1": {
+    "id": "prop_ramp_1",
+    "kind": "prop",
+    "name": "直尺弧形起跳坡，坡面保留刻度，末端以",
+    "category": "track_func",
+    "source": "blender_visual_minimax:script:curved_ramp",
+    "file": "models/prop_ramp_1.glb",
+    "bytes": 2561860,
+    "triangles": 2796,
+    "anchors": {
+      "bbox_min": [
+        -2.7,
+        0,
+        -0.59
+      ],
+      "bbox_max": [
+        2.7,
+        1.8948,
+        0.59
+      ],
+      "size": [
+        5.4,
+        1.8948,
+        1.18
+      ],
+      "center": [
+        0,
+        0.9474,
+        0
+      ]
+    },
+    "sha256": "fcb295dce6d6194a234e5291fb957fba997d061e801b879fa18fed54b7cfffa0"
+  },
+  "prop_itembox_1": {
+    "id": "prop_itembox_1",
+    "kind": "prop",
+    "name": "发光旋转积木魔方，半透明彩色立方体内",
+    "category": "track_func",
+    "source": "blender_visual_minimax:script:custom",
+    "file": "models/prop_itembox_1.glb",
+    "bytes": 2167292,
+    "triangles": 6348,
+    "anchors": {
+      "bbox_min": [
+        -0.65,
+        0,
+        -0.65
+      ],
+      "bbox_max": [
+        0.65,
+        1.22,
+        0.65
+      ],
+      "size": [
+        1.3,
+        1.22,
+        1.3
+      ],
+      "center": [
+        0,
+        0.61,
+        0
+      ]
+    },
+    "sha256": "588af55ed3c64342200add213c0b2fc00aefa0feed8e7a5ba8df6593930e5bf8"
+  },
+  "prop_lamp_1": {
+    "id": "prop_lamp_1",
+    "kind": "prop",
+    "name": "台灯式路灯，灯杆为哑光积木柱且不发光",
+    "category": "roadside",
+    "source": "blender_visual_minimax:script:custom",
+    "file": "models/prop_lamp_1.glb",
+    "bytes": 2583920,
+    "triangles": 3788,
+    "anchors": {
+      "bbox_min": [
+        -1.355,
+        0,
+        -1.355
+      ],
+      "bbox_max": [
+        1.355,
+        4.8,
+        1.355
+      ],
+      "size": [
+        2.71,
+        4.8,
+        2.71
+      ],
+      "center": [
+        0,
+        2.4,
+        0
+      ]
+    },
+    "sha256": "ed8f7981c3b3f962e7df7489bcfcc87ea2f6488f00b4532d1e016d8604f50e17"
+  },
+  "prop_bunting_arch": {
+    "id": "prop_bunting_arch",
+    "kind": "prop",
+    "name": "彩虹积木光门架，采用开放式倒U形独立",
+    "category": "track_func",
+    "source": "blender_visual_minimax:script:custom",
+    "file": "models/prop_bunting_arch.glb",
+    "bytes": 3203708,
+    "triangles": 3004,
+    "anchors": {
+      "bbox_min": [
+        -2.55,
+        0,
+        -0.6
+      ],
+      "bbox_max": [
+        2.55,
+        6.4,
+        0.6
+      ],
+      "size": [
+        5.1,
+        6.4,
+        1.2
+      ],
+      "center": [
+        0,
+        3.2,
+        0
+      ]
+    },
+    "sha256": "d195ed9cc59ea2f184deb47fd4d02d8e149f65c1da1efd1274902afe807b6d4a"
+  },
+  "prop_chevron_sign": {
+    "id": "prop_chevron_sign",
+    "kind": "prop",
+    "name": "折纸立体双箭头导视牌，红黄双面箭头随",
+    "category": "roadside",
+    "source": "blender_visual_minimax:script:custom",
+    "file": "models/prop_chevron_sign.glb",
+    "bytes": 2578100,
+    "triangles": 1964,
+    "anchors": {
+      "bbox_min": [
+        -1.0889,
+        0,
+        -0.33
+      ],
+      "bbox_max": [
+        1.0889,
+        2.8,
+        0.33
+      ],
+      "size": [
+        2.1777,
+        2.8,
+        0.6601
+      ],
+      "center": [
+        0,
+        1.4,
+        0
+      ]
+    },
+    "sha256": "9af6f74f6d046648d56e29253829bfd153b7b03aea6cacd16155e32bd531acad"
+  },
+  "prop_tire_barrier": {
+    "id": "prop_tire_barrier",
+    "kind": "prop",
+    "name": "橡皮擦缓冲墩，以粉色和蓝色橡皮擦块加",
+    "category": "track_func",
+    "source": "blender_visual_minimax:script:custom",
+    "file": "models/prop_tire_barrier.glb",
+    "bytes": 3765596,
+    "triangles": 9000,
+    "anchors": {
+      "bbox_min": [
+        -1.004,
+        0,
+        -0.6
+      ],
+      "bbox_max": [
+        1.004,
+        0.9,
+        0.6
+      ],
+      "size": [
+        2.008,
+        0.9,
+        1.2
+      ],
+      "center": [
+        0,
+        0.45,
+        0
+      ]
+    },
+    "sha256": "7977541e191cf29e5041698809e59f3f724a4bb1225eb33893e0716626a8e449"
+  },
+  "prop_tree_pine_1": {
+    "id": "prop_tree_pine_1",
+    "kind": "prop",
+    "name": "彩色铅笔树塔，以削尖的彩色铅笔和卷笔",
+    "category": "foliage",
+    "source": "blender_visual_minimax:script:custom",
+    "file": "models/prop_tree_pine_1.glb",
+    "bytes": 3352932,
+    "triangles": 7694,
+    "anchors": {
+      "bbox_min": [
+        -2.5106,
+        0,
+        -1.105
+      ],
+      "bbox_max": [
+        2.5106,
+        7.6,
+        1.105
+      ],
+      "size": [
+        5.0213,
+        7.6,
+        2.21
+      ],
+      "center": [
+        0,
+        3.8,
+        0
+      ]
+    },
+    "sha256": "d413ad4314c8bafd655e96d11985775b0634899ea0a22ddd3171de55fe2670c1"
+  },
+  "prop_tree_broad_1": {
+    "id": "prop_tree_broad_1",
+    "kind": "prop",
+    "name": "折纸书页树，以折叠书页形成宽冠树冠，",
+    "category": "foliage",
+    "source": "blender_visual_minimax:script:custom",
+    "file": "models/prop_tree_broad_1.glb",
+    "bytes": 3106128,
+    "triangles": 9000,
+    "anchors": {
+      "bbox_min": [
+        -2.7294,
+        -0.001,
+        -1.6785
+      ],
+      "bbox_max": [
+        2.7294,
+        6.484,
+        1.6792
+      ],
+      "size": [
+        5.4588,
+        6.485,
+        3.3577
+      ],
+      "center": [
+        0,
+        3.2415,
+        0.0003
+      ]
+    },
+    "sha256": "bb1ce34d23063891229005dc61e33c5c78c0659cd411f3b308c8ed0cf1df9530"
+  },
+  "prop_tree_blossom": {
+    "id": "prop_tree_blossom",
+    "kind": "prop",
+    "name": "图钉晶簇，以彩色图钉和透明积木颗粒形",
+    "category": "foliage",
+    "source": "blender_visual_minimax:script:custom",
+    "file": "models/prop_tree_blossom.glb",
+    "bytes": 2672532,
+    "triangles": 9000,
+    "anchors": {
+      "bbox_min": [
+        -3.1506,
+        0,
+        -2.9089
+      ],
+      "bbox_max": [
+        3.15,
+        5.8,
+        2.9094
+      ],
+      "size": [
+        6.3006,
+        5.8,
+        5.8183
+      ],
+      "center": [
+        -0.0003,
+        2.9,
+        0.0002
+      ]
+    },
+    "sha256": "edb26c761ecf9290fcd38a85048cec7793beed7d5c96fe904b4f523e870ffe0d"
+  },
+  "prop_bush_1": {
+    "id": "prop_bush_1",
+    "kind": "prop",
+    "name": "橡皮屑灌木，由粉色、蓝色和白色橡皮屑",
+    "category": "foliage",
+    "source": "blender_visual_minimax:script:custom",
+    "file": "models/prop_bush_1.glb",
+    "bytes": 3218344,
+    "triangles": 6380,
+    "anchors": {
+      "bbox_min": [
+        -1.5071,
+        0,
+        -1.2481
+      ],
+      "bbox_max": [
+        1.5071,
+        1.6434,
+        1.2481
+      ],
+      "size": [
+        3.0142,
+        1.6434,
+        2.4962
+      ],
+      "center": [
+        0,
+        0.8217,
+        0
+      ]
+    },
+    "sha256": "af17dabead4dec9fa7ac502a884ac4c307642a280c3a26d33cc811c33e26a85b"
+  },
+  "prop_rock_1": {
+    "id": "prop_rock_1",
+    "kind": "prop",
+    "name": "卷笔屑岩块，以卷曲木屑和折面纸团构成",
+    "category": "nature",
+    "source": "blender_visual_minimax:script:custom",
+    "file": "models/prop_rock_1.glb",
+    "bytes": 3796524,
+    "triangles": 9024,
+    "anchors": {
+      "bbox_min": [
+        -1.6853,
+        0,
+        -1.1
+      ],
+      "bbox_max": [
+        1.6853,
+        3.3369,
+        1.1
+      ],
+      "size": [
+        3.3707,
+        3.3369,
+        2.2
+      ],
+      "center": [
+        0,
+        1.6684,
+        0
+      ]
+    },
+    "sha256": "7fc30f992abb34c007e48b408f6b06ac75394a2b2c1bc9a488212ed4f2c72bae"
+  },
+  "prop_cliff_slab": {
+    "id": "prop_cliff_slab",
+    "kind": "prop",
+    "name": "堆叠书本崖壁，以不同尺寸的字典、笔记",
+    "category": "nature",
+    "source": "blender_visual_minimax:script:custom",
+    "file": "models/prop_cliff_slab.glb",
+    "bytes": 2982076,
+    "triangles": 9500,
+    "anchors": {
+      "bbox_min": [
+        -3.9482,
+        -0.5005,
+        -2.9901
+      ],
+      "bbox_max": [
+        4.579,
+        4.8474,
+        2.8436
+      ],
+      "size": [
+        8.5272,
+        5.3479,
+        5.8337
+      ],
+      "center": [
+        0.3154,
+        2.1734,
+        -0.0732
+      ]
+    },
+    "sha256": "1f945a8fbc9154b1a147163a839e68a75de87b172b872a5f3a3b39432991997d"
+  },
+  "prop_balloon_1": {
+    "id": "prop_balloon_1",
+    "kind": "prop",
+    "name": "彩色折纸热气球，以折纸气囊和积木吊篮",
+    "category": "sky_accent",
+    "source": "blender_visual_minimax:script:custom",
+    "file": "models/prop_balloon_1.glb",
+    "bytes": 3045364,
+    "triangles": 7048,
+    "anchors": {
+      "bbox_min": [
+        -3.2273,
+        0,
+        -3.2273
+      ],
+      "bbox_max": [
+        3.2273,
+        9.5,
+        3.2273
+      ],
+      "size": [
+        6.4546,
+        9.5,
+        6.4546
+      ],
+      "center": [
+        0,
+        4.75,
+        0
+      ]
+    },
+    "sha256": "832f5c464ebadc70ae7ac0607e1c0549105abbadc291086f4c4a52f6e10f804a"
+  },
+  "prop_blimp_1": {
+    "id": "prop_blimp_1",
+    "kind": "prop",
+    "name": "纸飞艇，以折纸艇身、铅笔杆尾翼和积木",
+    "category": "sky_accent",
+    "source": "blender_visual_minimax:script:custom",
+    "file": "models/prop_blimp_1.glb",
+    "bytes": 3532112,
+    "triangles": 5996,
+    "anchors": {
+      "bbox_min": [
+        -5.025,
+        0,
+        -3.2453
+      ],
+      "bbox_max": [
+        5.025,
+        6.4906,
+        3.2453
+      ],
+      "size": [
+        10.05,
+        6.4906,
+        6.4906
+      ],
+      "center": [
+        0,
+        3.2453,
+        0
+      ]
+    },
+    "sha256": "8ff04780b25cd338b4ca7ca5207f957eb89a19537846b04bd0be77ff5c2c1ba7"
+  },
+  "prop_billboard_1": {
+    "id": "prop_billboard_1",
+    "kind": "prop",
+    "name": "手绘贴纸广告牌，以硬纸板为底、彩色贴",
+    "category": "roadside",
+    "source": "blender_visual_minimax:script:custom",
+    "file": "models/prop_billboard_1.glb",
+    "bytes": 2838736,
+    "triangles": 5952,
+    "anchors": {
+      "bbox_min": [
+        -2.47,
+        0,
+        -0.75
+      ],
+      "bbox_max": [
+        2.47,
+        4.2,
+        0.75
+      ],
+      "size": [
+        4.94,
+        4.2,
+        1.5
+      ],
+      "center": [
+        0,
+        2.1,
+        0
+      ]
+    },
+    "sha256": "e0477b695a697dbd6b9e0cd7a8d3e16c6886eb1143d88dcc9170d17981c6b3b6"
+  },
+  "prop_banner_post": {
+    "id": "prop_banner_post",
+    "kind": "prop",
+    "name": "三角尺旗杆，以铅笔杆作立柱、三角尺作",
+    "category": "roadside",
+    "source": "blender_visual_minimax:script:custom",
+    "file": "models/prop_banner_post.glb",
+    "bytes": 2961948,
+    "triangles": 8776,
+    "anchors": {
+      "bbox_min": [
+        -1.5401,
+        0,
+        -0.675
+      ],
+      "bbox_max": [
+        1.5401,
+        5,
+        0.675
+      ],
+      "size": [
+        3.0801,
+        5,
+        1.35
+      ],
+      "center": [
+        0,
+        2.5,
+        0
+      ]
+    },
+    "sha256": "57f71d2eab6058ccf74b72e213f5a357377767b7aa578f050a94b43b0856d509"
+  },
+  "prop_stall_1": {
+    "id": "prop_stall_1",
+    "kind": "prop",
+    "name": "贴纸补给亭，以纸盒墙体、胶带卷屋顶和",
+    "category": "decor",
+    "source": "blender_visual_minimax:script:custom",
+    "file": "models/prop_stall_1.glb",
+    "bytes": 3856764,
+    "triangles": 9000,
+    "anchors": {
+      "bbox_min": [
+        -2.06,
+        0,
+        -1.24
+      ],
+      "bbox_max": [
+        2.06,
+        3.48,
+        1.24
+      ],
+      "size": [
+        4.12,
+        3.48,
+        2.48
+      ],
+      "center": [
+        0,
+        1.74,
+        0
+      ]
+    },
+    "sha256": "e9d065408f9b0a19d5d0f208c632399030a66f3e9205d341968463f1e3ebf36d"
+  },
+  "prop_crates_1": {
+    "id": "prop_crates_1",
+    "kind": "prop",
+    "name": "积木零件盒与散落凸点货堆，包含透明零",
+    "category": "decor",
+    "source": "blender_visual_minimax:script:custom",
+    "file": "models/prop_crates_1.glb",
+    "bytes": 2865496,
+    "triangles": 9000,
+    "anchors": {
+      "bbox_min": [
+        -1.1,
+        -0.0011,
+        -0.87
+      ],
+      "bbox_max": [
+        1.1,
+        1.4011,
+        0.87
+      ],
+      "size": [
+        2.2,
+        1.4022,
+        1.74
+      ],
+      "center": [
+        0,
+        0.7,
+        0
+      ]
+    },
+    "sha256": "52dc551617d0b54b9be9743138a3f178d8dc9b2e3f3ae708f36eed91754c2684"
+  },
+  "prop_vista_peak_1": {
+    "id": "prop_vista_peak_1",
+    "kind": "prop",
+    "name": "书堆山，以多层字典、画册和笔记本堆成",
+    "category": "vista_terrain",
+    "source": "blender_visual_minimax:script:custom",
+    "file": "models/prop_vista_peak_1.glb",
+    "bytes": 3525608,
+    "triangles": 14000,
+    "anchors": {
+      "bbox_min": [
+        -29.5,
+        0,
+        -13.6
+      ],
+      "bbox_max": [
+        29.5,
+        48,
+        13.6
+      ],
+      "size": [
+        59,
+        48,
+        27.2
+      ],
+      "center": [
+        0,
+        24,
+        0
+      ]
+    },
+    "sha256": "573d639e3095e2dc804da61ecf84ca6db6cb9e3625acc75201dd4f79805f3ae0"
+  },
+  "prop_vista_mesa_1": {
+    "id": "prop_vista_mesa_1",
+    "kind": "prop",
+    "name": "字典台地，以厚重字典和书脊形成远景宽",
+    "category": "vista_terrain",
+    "source": "blender_visual_minimax:script:custom",
+    "file": "models/prop_vista_mesa_1.glb",
+    "bytes": 3957716,
+    "triangles": 14000,
+    "anchors": {
+      "bbox_min": [
+        -34.7211,
+        0,
+        -22.9
+      ],
+      "bbox_max": [
+        34.7211,
+        42.1537,
+        22.9
+      ],
+      "size": [
+        69.4422,
+        42.1537,
+        45.8
+      ],
+      "center": [
+        0,
+        21.0769,
+        0
+      ]
+    },
+    "sha256": "61f10f8c152b0baea4ca28d980e18214275264b4a23229e74fb473b6b0444e30"
+  },
+  "prop_skyline_tower_a": {
+    "id": "prop_skyline_tower_a",
+    "kind": "prop",
+    "name": "巨型书架塔，以多层书架、书脊和积木连",
+    "category": "vista_arch",
+    "source": "blender_visual_minimax:script:custom",
+    "file": "models/prop_skyline_tower_a.glb",
+    "bytes": 3542188,
+    "triangles": 13884,
+    "anchors": {
+      "bbox_min": [
+        -25.5,
+        0,
+        -8
+      ],
+      "bbox_max": [
+        25.5,
+        68,
+        8
+      ],
+      "size": [
+        51,
+        68,
+        16
+      ],
+      "center": [
+        0,
+        34,
+        0
+      ]
+    },
+    "sha256": "6adbf8b089ef052821f7a284c5ef4b1a26884252f0d9233279fe7dd9900937dc"
+  },
+  "prop_vista_arch_far": {
+    "id": "prop_vista_arch_far",
+    "kind": "prop",
+    "name": "书架拱廊，以高耸书架、书脊拱洞和错落",
+    "category": "vista_arch",
+    "source": "blender_visual_minimax:script:custom",
+    "file": "models/prop_vista_arch_far.glb",
+    "bytes": 3875004,
+    "triangles": 15180,
+    "anchors": {
+      "bbox_min": [
+        -18.6,
+        0,
+        -4.9
+      ],
+      "bbox_max": [
+        18.6,
+        38.01,
+        4.9
+      ],
+      "size": [
+        37.2,
+        38.01,
+        9.8
+      ],
+      "center": [
+        0,
+        19.005,
+        0
+      ]
+    },
+    "sha256": "1c0bc88affa1de3dad10a874a0607e9cd7b6bc910d639d02a7c56fee96f351d3"
+  },
+  "prop_vista_spire_1": {
+    "id": "prop_vista_spire_1",
+    "kind": "prop",
+    "name": "台灯塔，以巨型台灯支架和灯罩形成远景",
+    "category": "vista_arch",
+    "source": "blender_visual_minimax:script:custom",
+    "file": "models/prop_vista_spire_1.glb",
+    "bytes": 3766644,
+    "triangles": 10084,
+    "anchors": {
+      "bbox_min": [
+        -14,
+        0,
+        -6.7
+      ],
+      "bbox_max": [
+        14,
+        46.0938,
+        6.7
+      ],
+      "size": [
+        28,
+        46.0938,
+        13.4
+      ],
+      "center": [
+        0,
+        23.0469,
+        0
+      ]
+    },
+    "sha256": "0dc7dd774a210088138021cbf8129b74760028b6c6ec23fd50e6fc2eb18d1691"
+  },
+  "prop_skyline_tower_b": {
+    "id": "prop_skyline_tower_b",
+    "kind": "prop",
+    "name": "双联卷笔刀齿轮塔，以两座卷笔刀动力塔",
+    "category": "vista_arch",
+    "source": "blender_visual_minimax:script:custom",
+    "file": "models/prop_skyline_tower_b.glb",
+    "bytes": 3553176,
+    "triangles": 11984,
+    "anchors": {
+      "bbox_min": [
+        -76.3,
+        0,
+        -14.7365
+      ],
+      "bbox_max": [
+        76.3,
+        88,
+        14.7366
+      ],
+      "size": [
+        152.6,
+        88,
+        29.4731
+      ],
+      "center": [
+        0,
+        44,
+        0
+      ]
+    },
+    "sha256": "5df52df3d9e9390db794852be623cf76e21caf523579177a7289d4197b8cf779"
+  },
+  "prop_scene_spring_doll": {
+    "id": "prop_scene_spring_doll",
+    "kind": "prop",
+    "file": "models/prop_scene_spring_doll.glb",
+    "source": "blender:script:custom",
+    "bytes": 2045716,
+    "triangles": 5012,
+    "anchors": {
+      "bbox_min": [
+        -1.5,
+        0,
+        -1.5
+      ],
+      "bbox_max": [
+        1.5,
+        4.475,
+        1.5
+      ],
+      "size": [
+        3,
+        4.475,
+        3
+      ],
+      "center": [
+        0,
+        2.2375,
+        0
+      ]
+    },
+    "sha256": "7aa16ef6ccbbb6c64621a049760a146725666cf0c3bcbab60127541c7e3c9092"
+  },
+  "prop_scene_sharpener": {
+    "id": "prop_scene_sharpener",
+    "kind": "prop",
+    "file": "models/prop_scene_sharpener.glb",
+    "source": "blender:script:custom",
+    "bytes": 2222044,
+    "triangles": 1268,
+    "anchors": {
+      "bbox_min": [
+        -4.025,
+        0,
+        -2.035
+      ],
+      "bbox_max": [
+        4.025,
+        4.55,
+        2.035
+      ],
+      "size": [
+        8.05,
+        4.55,
+        4.07
+      ],
+      "center": [
+        0,
+        2.275,
+        0
+      ]
+    },
+    "sha256": "f572a4d5d298806b951e3d5a6cf550a532eb174953ec482a7f3fb2b79d24a3f0"
+  },
+  "prop_scene_mech_hand": {
+    "id": "prop_scene_mech_hand",
+    "kind": "prop",
+    "file": "models/prop_scene_mech_hand.glb",
+    "source": "blender:script:custom",
+    "bytes": 1871016,
+    "triangles": 864,
+    "anchors": {
+      "bbox_min": [
+        -2.2,
+        0,
+        -4.425
+      ],
+      "bbox_max": [
+        2.2,
+        8.3,
+        4.425
+      ],
+      "size": [
+        4.4,
+        8.3,
+        8.85
+      ],
+      "center": [
+        0,
+        4.15,
+        0
+      ]
+    },
+    "sha256": "94764ae9bd80b6c4937eadc449a3842b492dd25b08e54f1f79f65a96d22f115f"
+  },
+  "prop_scene_rail_block": {
+    "id": "prop_scene_rail_block",
+    "kind": "prop",
+    "file": "models/prop_scene_rail_block.glb",
+    "source": "blender:script:custom",
+    "bytes": 2616456,
+    "triangles": 456,
+    "anchors": {
+      "bbox_min": [
+        -0.62,
+        0,
+        -1
+      ],
+      "bbox_max": [
+        0.62,
+        0.445,
+        1
+      ],
+      "size": [
+        1.24,
+        0.445,
+        2
+      ],
+      "center": [
+        0,
+        0.2225,
+        0
+      ]
+    },
+    "sha256": "f61c9b5b461dae88a5d3b46d5e9da4d6a19a96f17a81a4f6b6ba1ff2523b2984"
+  },
+  "prop_scene_book_stack": {
+    "id": "prop_scene_book_stack",
+    "kind": "prop",
+    "file": "models/prop_scene_book_stack.glb",
+    "source": "blender:script:custom",
+    "bytes": 2097984,
+    "triangles": 1504,
+    "anchors": {
+      "bbox_min": [
+        -9,
+        0,
+        -6.5
+      ],
+      "bbox_max": [
+        9,
+        6.3,
+        6.5
+      ],
+      "size": [
+        18,
+        6.3,
+        13
+      ],
+      "center": [
+        0,
+        3.15,
+        0
+      ]
+    },
+    "sha256": "3a81e7e3a4c6d4f6824fa3e72b884b96451581fb39be2e351a129a2b62fc9b84"
+  },
+  "prop_scene_pencil_cup": {
+    "id": "prop_scene_pencil_cup",
+    "kind": "prop",
+    "file": "models/prop_scene_pencil_cup.glb",
+    "source": "blender:script:custom",
+    "bytes": 1485196,
+    "triangles": 256,
+    "anchors": {
+      "bbox_min": [
+        -3,
+        0,
+        -3
+      ],
+      "bbox_max": [
+        3,
+        17.45,
+        3
+      ],
+      "size": [
+        6,
+        17.45,
+        6
+      ],
+      "center": [
+        0,
+        8.725,
+        0
+      ]
+    },
+    "sha256": "ed876af4362acdabc3e4dfe8c89fa5300a1cfcb81919222538d56c217f3d4069"
+  },
+  "prop_scene_open_fence": {
+    "id": "prop_scene_open_fence",
+    "kind": "prop",
+    "file": "models/prop_scene_open_fence.glb",
+    "source": "blender:script:custom",
+    "bytes": 2209016,
+    "triangles": 504,
+    "anchors": {
+      "bbox_min": [
+        -0.09,
+        0,
+        -1
+      ],
+      "bbox_max": [
+        0.09,
+        0.68,
+        1
+      ],
+      "size": [
+        0.18,
+        0.68,
+        2
+      ],
+      "center": [
+        0,
+        0.34,
+        0
+      ]
+    },
+    "sha256": "7addad0cdec3e5164e9c663c62d5e15b54810087c55a269063a7dc44cc468dcc"
+  }
+}
